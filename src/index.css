@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-cream text-espresso font-body antialiased;
+  opacity: 1;
+}
+
+/* Everything renders fully visible immediately — no hidden scroll-reveal states */
+section,
+article,
+img,
+form {
+  opacity: 1;
+}
+
+::selection {
+  background: #c85a32;
+  color: #faf7f2;
+}
